@@ -1,0 +1,44 @@
+services:
+  - type: web
+    name: airis-api
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22.14.0"
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_CHAT_MODEL
+        value: gemini-flash-lite-latest
+      - key: GEMINI_EMBED_MODEL
+        value: gemini-embedding-001
+      - key: EMBEDDING_DIMENSIONS
+        value: "768"
+      - key: VECTOR_INDEX_NAME
+        value: chunk_vector_index
+      - key: CLIENT_URL
+        sync: false
+      - key: HYBRID_SEARCH_ENABLED
+        value: "true"
+      - key: MAX_FILE_SIZE_MB
+        value: "10"
+      - key: MAX_PDF_PAGES
+        value: "100"
+      - key: OCR_MAX_PAGES
+        value: "30"
+      - key: OCR_PAGES_PER_BATCH
+        value: "6"
+      - key: MAX_DOCS_PER_USER
+        value: "15"
+      - key: MAX_QUESTIONS_PER_DAY
+        value: "50"

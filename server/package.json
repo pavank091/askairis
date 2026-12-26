@@ -1,0 +1,29 @@
+{
+  "name": "ragbot-server",
+  "version": "1.0.0",
+  "description": "Interview-ready MERN + Gemini + MongoDB Atlas Vector Search RAG Chatbot API",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test:math": "node scripts/testRagMath.js"
+  },
+  "engines": {
+    "node": ">=20.16.0"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.12.1",
+    "multer": "^2.5.0",
+    "pdf-parse": "^2.4.5",
+    "zod": "^3.24.2"
+  }
+}
