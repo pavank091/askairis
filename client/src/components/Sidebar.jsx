@@ -783,7 +783,7 @@ export function Sidebar({
                 ) : (
                   <ChevronRight className="h-3 w-3" />
                 )}
-                {activeProjectId ? "Project chats" : "Recent chats"}
+                {activeProjectId ? "Project chats" : "RECENTS"}
               </button>
             </div>
 
